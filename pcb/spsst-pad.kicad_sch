@@ -1,0 +1,1346 @@
+(kicad_sch
+(version 20231120)
+(generator "eeschema")
+(generator_version "8.0")
+(uuid "57b68e99-04da-4ae1-96ef-3ce88ed9109f")
+(paper "A4")
+(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+		)
+		(symbol "Switch:SW_SPST"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPST"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single Pole Single Throw (SPST) switch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch lever"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_SPST_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.254) (xy 1.524 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPST_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:+3.3V"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:+5V"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "mylib:XIAO-nRF52840" (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 14.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "XIAO nRF52840" (at 0 -16.740000000000002 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Seeed Studio XIAO nRF52840, flush-soldered" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "XIAO-nRF52840_0_1" (rectangle (start -12.7 12.7) (end 12.7 -15.24) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "XIAO-nRF52840_1_1" (pin bidirectional line (at -15.24 10.16 0) (length 2.54) (name "D0" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 7.62 0) (length 2.54) (name "D1" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 5.08 0) (length 2.54) (name "D2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 2.54 0) (length 2.54) (name "D3" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 0.0 0) (length 2.54) (name "D4" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 -2.539999999999999 0) (length 2.54) (name "D5" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 -5.08 0) (length 2.54) (name "D6" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin power_out line (at 15.24 10.16 180) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27))))) (pin power_out line (at 15.24 7.62 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27))))) (pin power_out line (at 15.24 5.08 180) (length 2.54) (name "3V3" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 2.54 180) (length 2.54) (name "D10" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 0.0 180) (length 2.54) (name "D9" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 -2.539999999999999 180) (length 2.54) (name "D8" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 -5.08 180) (length 2.54) (name "D7" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 -10.16 180) (length 2.54) (name "BAT+" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27))))) (pin power_in line (at 15.24 -12.7 180) (length 2.54) (name "BAT-" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27)))))))
+(symbol "mylib:LiPo_JST-PH" (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 4.04 0) (effects (font (size 1.27 1.27)))) (property "Value" "JST-PH 2P" (at 0 -6.58 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "3.7V LiPo connector" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "LiPo_JST-PH_0_1" (rectangle (start -5.08 2.54) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "LiPo_JST-PH_1_1" (pin passive line (at 7.62 0 180) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 -2.54 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))
+(symbol "mylib:SW_SPDT_Slide" (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "SW" (at 0 5.3100000000000005 0) (effects (font (size 1.27 1.27)))) (property "Value" "OS102011MS2QN1" (at 0 -5.3100000000000005 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "SPDT slide switch, pin 2 common" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(symbol "SW_SPDT_Slide_0_1" (rectangle (start -5.08 3.81) (end 5.08 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "SW_SPDT_Slide_1_1" (pin passive line (at -7.62 0 0) (length 2.54) (name "COM" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 2.54 180) (length 2.54) (name "ON" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 -2.54 180) (length 2.54) (name "OFF" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))))
+	)
+(junction
+		(at 118.11 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a0eabef-30f6-4505-ad29-41fbd15bc1c5")
+	)
+(wire
+		(pts
+			(xy 140.97 67.31) (xy 140.97 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "276b9e2d-c71a-4865-b129-c2724f5cfa06")
+	)
+(wire
+		(pts
+			(xy 96.52 77.47) (xy 118.11 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28002b3a-cea4-4b38-86da-a33befe09eea")
+	)
+(wire
+		(pts
+			(xy 96.52 67.31) (xy 96.52 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30a96973-c0c4-49b4-b7f8-405f76783602")
+	)
+(wire
+		(pts
+			(xy 140.97 77.47) (xy 118.11 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "332340de-3a3d-4119-b943-57e95e798828")
+	)
+(wire
+		(pts
+			(xy 83.82 67.31) (xy 86.36 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d920fce-5517-43ba-9d52-3dcc1a8badab")
+	)
+(wire
+		(pts
+			(xy 125.73 67.31) (xy 130.81 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "650d157a-07f8-40d6-b49c-0130e8918406")
+	)
+(wire
+		(pts
+			(xy 118.11 77.47) (xy 118.11 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89aab444-8809-42b3-94a2-62babd2eb269")
+	)
+(wire
+		(pts
+			(xy 118.11 67.31) (xy 118.11 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d429cc-2051-49de-9a19-a21a2c44ae84")
+	)
+(wire
+		(pts
+			(xy 104.14 67.31) (xy 107.95 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d18c21-179e-4c14-9139-1b6996f7e9fe")
+	)
+(global_label "K1"
+		(shape input)
+		(at 83.82 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0eb3d8e0-439a-44b0-8c2b-a76326985dd1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.3553 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+(global_label "K3"
+		(shape input)
+		(at 125.73 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7eeb380-728b-4f0d-a0ad-34a02fb23500")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.2653 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+(global_label "K2"
+		(shape input)
+		(at 104.14 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bfd95719-8a02-4585-91fe-fbcd4bcac593")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.6753 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 167.64 132.08 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07267de5-11f7-4dfb-b030-23d88ed72e14")
+		(property "Reference" "H5"
+			(at 170.18 130.8099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 170.18 133.3499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_5mm"
+			(at 167.64 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 167.64 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "spsst-pad"
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 118.11 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09b20e07-d7eb-45ae-9dea-a3b87abd31ce")
+		(property "Reference" "#PWR02"
+			(at 118.11 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 118.11 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 118.11 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b9d4c512-84c7-4f74-b114-0aff31383b2b")
+		)
+		(instances
+			(project ""
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 171.45 114.3 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c471e55-27c1-4f6f-b7a1-0c8650c32b94")
+		(property "Reference" "H3"
+			(at 173.99 113.0299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 173.99 115.5699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_5mm"
+			(at 171.45 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 171.45 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 171.45 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "spsst-pad"
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 146.05 113.03 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c2d08e8-d845-435f-a3e6-cf6c44414258")
+		(property "Reference" "H4"
+			(at 148.59 111.7599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 148.59 114.2999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_5mm"
+			(at 146.05 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 146.05 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 146.05 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "spsst-pad"
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 168.91 102.87 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c0f5ab5-fd34-4073-b993-65d3a5f8c6f5")
+		(property "Reference" "H2"
+			(at 171.45 101.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 171.45 104.1399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_5mm"
+			(at 168.91 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 168.91 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "spsst-pad"
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 113.03 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "78ff7396-a5f2-47bb-88af-4c7d9304227e")
+		(property "Reference" "SW2"
+			(at 113.03 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 113.03 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 113.03 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 113.03 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "74306d72-458f-4e08-9dbb-8125b49ed4f2")
+		)
+		(pin "2"
+			(uuid "b9b207c8-0f07-4eb0-a8f9-7065da0fba03")
+		)
+		(instances
+			(project "spsst-pad"
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 146.05 102.87 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "79b8a24a-7322-40c6-8444-36d8fc3ffb16")
+		(property "Reference" "H1"
+			(at 148.59 101.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 148.59 104.1399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_5mm"
+			(at 146.05 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 146.05 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 146.05 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 91.44 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb06074b-737a-4d1f-9f3a-a4e5f553aa03")
+		(property "Reference" "SW1"
+			(at 91.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 91.44 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 91.44 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 91.44 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 91.44 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dbeb463b-36da-4625-95ea-1382e81d81ea")
+		)
+		(pin "2"
+			(uuid "046838a5-9dd1-4b7b-a389-3842be07ba66")
+		)
+		(instances
+			(project ""
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 135.89 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2e223a1-104b-4a8d-b2ab-2d79d8abd109")
+		(property "Reference" "SW3"
+			(at 135.89 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 135.89 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 135.89 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 135.89 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 135.89 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e0145526-06bb-4fb1-b759-184483710f33")
+		)
+		(pin "2"
+			(uuid "4499c355-84ea-49e8-9eb7-d45fa036076a")
+		)
+		(instances
+			(project "spsst-pad"
+				(path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol (lib_id "mylib:XIAO-nRF52840") (at 48.26 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "45874a85-aee1-5e3e-a83e-221df06b3044") (property "Reference" "U1" (at 48.26 43.42 0) (effects (font (size 1.27 1.27))))(property "Value" "XIAO nRF52840" (at 48.26 76.42 0) (effects (font (size 1.27 1.27))))(property "Footprint" "mylib:XIAO-nRF52840-Flush" (at 48.26 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 48.26 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 48.26 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "38680869-3f4e-5aec-9cac-7dea927f2561")) (pin "2" (uuid "d76f10e5-2240-5a7c-a688-0bc96ba1f66c")) (pin "3" (uuid "0a5f5efa-95c9-5c52-bde3-a708a5627609")) (pin "4" (uuid "c575a9ad-3b6f-548c-bb72-71952498829f")) (pin "5" (uuid "a1858794-8ac3-54f1-a2b3-4197a377b43a")) (pin "6" (uuid "276083fb-dd24-59fe-9511-b1593dd933dd")) (pin "7" (uuid "2569c607-d5ee-5b06-bba2-1b990dbf31ae")) (pin "8" (uuid "cf59c4be-8777-5caf-931a-a4f2d87b8f08")) (pin "9" (uuid "1ae460cb-0b81-5508-8a48-943eab7261ec")) (pin "10" (uuid "1b47f06c-e116-57b2-833a-553380f9d53d")) (pin "11" (uuid "1fa17d2d-7e88-5c12-a5aa-6b5245a44c92")) (pin "12" (uuid "02e077be-d8db-5c73-a0e4-1729563ebf65")) (pin "13" (uuid "6eca5b33-7df2-5030-b8cc-81ebeba8914b")) (pin "14" (uuid "a341e228-fc8d-578b-bb80-9662cbab5027")) (pin "19" (uuid "3252da88-da89-5f1c-8643-44a15f435297")) (pin "20" (uuid "8365df16-6c26-53b0-b59d-8d9a5fe3b6eb")) (instances (project "spsst-pad" (path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f" (reference "U1") (unit 1)))))
+(no_connect (at 33.02 48.26) (uuid "ab36626d-3896-5b99-a735-8606579bc399"))
+(no_connect (at 33.02 50.8) (uuid "d1960720-8843-58f7-b272-94873273000d"))
+(no_connect (at 33.02 53.34) (uuid "f26d4c59-2f18-5bd1-86bd-5bf0d4fef590"))
+(no_connect (at 33.02 55.88) (uuid "4a24eb4b-c596-536b-a862-467b26f97818"))
+(no_connect (at 33.02 58.42) (uuid "846811ce-4ee5-5666-b87d-41fc2d763c72"))
+(no_connect (at 33.02 60.96) (uuid "4293cdea-8f4b-5bdb-a1d5-db99ef904d53"))
+(no_connect (at 33.02 63.5) (uuid "d45fdd2d-8c1a-5d68-b518-c670ff31b591"))
+(no_connect (at 63.5 48.26) (uuid "22c5e273-1498-5a17-ab27-0a13847481b7"))
+(global_label "GND" (shape passive) (at 63.5 50.8 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b5be6baa-3b34-5c6f-85ca-3ed557995f5e"))
+(no_connect (at 63.5 53.34) (uuid "cc0c4a98-c23d-58b8-bdb1-147cb6f0157a"))
+(no_connect (at 63.5 55.88) (uuid "7a9783e9-9c37-5e48-9423-fa112f0db4ae"))
+(global_label "K3" (shape passive) (at 63.5 58.42 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5d4f481b-1cba-5d5e-8e60-84fb1be3bda4"))
+(global_label "K2" (shape passive) (at 63.5 60.96 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c7d73588-af59-513c-9989-ff34aa3de68a"))
+(global_label "K1" (shape passive) (at 63.5 63.5 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "97ed6a88-9c4c-5e50-ab78-e26feac89865"))
+(global_label "VBAT" (shape passive) (at 63.5 68.58 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c6dafd55-d346-5dff-8468-fbe15d1e2bc5"))
+(global_label "GND" (shape passive) (at 63.5 71.12 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c2755408-a198-5803-a274-f9b635e9cc97"))
+(symbol (lib_id "mylib:LiPo_JST-PH") (at 45.72 114.3 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f211b1bb-c5a7-5012-a3e1-d151c71565fa") (property "Reference" "J1" (at 45.72 99.3 0) (effects (font (size 1.27 1.27))))(property "Value" "JST-PH 2P 3.7V LiPo" (at 45.72 122.3 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal" (at 45.72 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 45.72 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 45.72 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid "b8077644-906f-5a6b-b402-eda7d25e3b59")) (pin "2" (uuid "455cfeec-321c-5f44-9456-af795675223a")) (instances (project "spsst-pad" (path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f" (reference "J1") (unit 1)))))
+(global_label "BAT_RAW" (shape passive) (at 53.34 114.3 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "55ce6fb4-b126-5f98-a1da-2ca1144d8f99"))
+(global_label "GND" (shape passive) (at 53.34 116.84 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "94ce55b1-0c46-54bd-877c-f3860d54648f"))
+(symbol (lib_id "mylib:SW_SPDT_Slide") (at 91.44 114.3 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d9cb976c-5a54-57ce-b30d-ed6cb300de9a") (property "Reference" "SW4" (at 91.44 99.3 0) (effects (font (size 1.27 1.27))))(property "Value" "OS102011MS2QN1" (at 91.44 122.3 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q" (at 91.44 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 91.44 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 91.44 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "2" (uuid "5aad7f02-8d6c-5310-b420-3ec8754c68bd")) (pin "1" (uuid "49e59c17-39c1-59d4-b12b-1f1fd86665b8")) (pin "3" (uuid "968d4bd6-31f8-523b-b6e7-b15a88166700")) (instances (project "spsst-pad" (path "/57b68e99-04da-4ae1-96ef-3ce88ed9109f" (reference "SW4") (unit 1)))))
+(global_label "VBAT" (shape passive) (at 83.82 114.3 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2d1aebb7-2395-5bd7-8754-a74dfbf69281"))
+(global_label "BAT_RAW" (shape passive) (at 99.06 111.76 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "710fb9ff-50cb-5728-8357-d7789210c178"))
+(no_connect (at 99.06 116.84) (uuid "f9c1067a-704d-5ae1-abc1-fe2720751d6a"))
+(global_label "GND" (shape passive) (at 118.11 77.47 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dbca253c-9b47-5c3a-be81-0cc7bae6fb99"))
+(text "SPSST Pad (Bluetooth) - Emmanuel, KaiHang, Keene, Barry, JunHee\nV1 by Jerry (jer123se12)\nU1 is soldered flat: BAT+/BAT- are filled from the back through the slots" (exclude_from_sim no) (at 38.1 140 0) (effects (font (size 1.8 1.8)) (justify left)) (uuid "72428362-c035-5a0a-b0b3-95d728290c2a"))
+(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
