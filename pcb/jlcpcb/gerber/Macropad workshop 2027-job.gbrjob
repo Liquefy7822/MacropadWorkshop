@@ -34,42 +34,42 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "spsst-pad-F_Cu.gbr",
+      "Path": "Macropad workshop 2027-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "spsst-pad-B_Cu.gbr",
+      "Path": "Macropad workshop 2027-B_Cu.gbr",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "spsst-pad-F_Paste.gbr",
+      "Path": "Macropad workshop 2027-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "spsst-pad-F_Silkscreen.gbr",
+      "Path": "Macropad workshop 2027-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "spsst-pad-B_Silkscreen.gbr",
+      "Path": "Macropad workshop 2027-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "spsst-pad-F_Mask.gbr",
+      "Path": "Macropad workshop 2027-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "spsst-pad-B_Mask.gbr",
+      "Path": "Macropad workshop 2027-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "spsst-pad-Edge_Cuts.gbr",
+      "Path": "Macropad workshop 2027-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

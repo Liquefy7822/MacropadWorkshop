@@ -1,5 +1,7 @@
 # ⚡ SPSST Pad (Bluetooth)
 
+**Macropad Workshop 2027**
+
 A 3-key macropad you solder yourself. Works over Bluetooth or USB-C.
 
 By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by **Jerry** ([jer123se12](https://github.com/jer123se12/MacropadWorkshop)).
@@ -15,6 +17,7 @@ By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by *
 | `pcb/` | KiCad 8 project, parts list, JLCPCB files |
 | `firmware/` | `spsst_pad.uf2` to flash, plus source |
 | `lazercut-3mm/` | Acrylic case (resized for this version) |
+| `docs/` | Build guide and pictures |
 | `old/` | Earlier versions, including Jerry's RP2040 V5 |
 
 ## 🛠️ Parts for one pad
@@ -24,7 +27,7 @@ By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by *
 | **SuperMini nRF52840** with pin headers | 1 | Sold as "nice!nano V2 compatible". Replaces the RP2040-Zero, which has no Bluetooth |
 | USB-C data cable | 1 | Doesn't come with the SuperMini |
 | MX-style switch + keycap | 3 | |
-| PCB | 1 | `pcb/jlcpcb/GERBER-spsst-pad.zip` |
+| PCB | 1 | `pcb/jlcpcb/Macropad workshop 2027.zip` |
 | 3 mm acrylic: BottomPlate, TopPlate, TopSpacer, BottomSpacer | 1 each | **New files.** V5 acrylic doesn't fit |
 | M2 × 8 mm standoff | 4 | |
 | M2 × 5 mm screw | 8 | |
@@ -38,14 +41,18 @@ Full list: [`pcb/BOM.csv`](pcb/BOM.csv).
 
 ## 🏭 Order the PCB
 
-Upload `pcb/jlcpcb/GERBER-spsst-pad.zip` to JLCPCB: 2 layers, 1.6 mm. The board is just under 100 mm long. Everything is hand-soldered, so no assembly service is needed.
+Upload `pcb/jlcpcb/Macropad workshop 2027.zip` to JLCPCB: 2 layers, 1.6 mm. The board is just under 100 mm long. Everything is hand-soldered, so no assembly service is needed.
 
 ## 🔧 Build it
+
+[![Build guide](docs/build-guide.png)](docs/build-guide.pdf)
+
+**Picture guide: [PDF](docs/build-guide.pdf) · [editable slides](docs/build-guide.pptx).** The short version:
 
 1. **Flash first.** Follow [`firmware/README.md`](firmware/README.md) and check the SuperMini shows up on Bluetooth *before* soldering it down. Clones are sometimes dead on arrival.
 2. *(Battery only)* Solder the **battery plug (J1)** on the **back**, opening towards the keys. Trim its legs on the front.
 3. **SuperMini** on the **front**, on its pin headers, chip side up, USB at the board edge. `B-` and `B+` are the pins next to the USB port. Solder all 26 pins from the back and **trim them short**.
-4. **Switches and case:** follow the [V5 picture guide](old/hardware/V5/instructions.png). The steps are the same.
+4. **Switches and case:** follow steps 2 and 3 of the picture guide.
 5. *(Battery only)* With the battery unplugged, check with a multimeter that `+` and `−` at J1 don't beep. Cover the trimmed pins with Kapton tape, then foam-tape the battery to the BottomPlate at the USB end.
 
 ### 🔋 Battery safety
