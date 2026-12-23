@@ -1,0 +1,5 @@
+config SPSST_PAD_UNIQUE_NAME
+    bool "Give every pad its own Bluetooth name, and a key combo that types it"
+    default y
+    depends on SHIELD_SPSST_PAD && ZMK_BLE
+    select BT_DEVICE_NAME_DYNAMIC
