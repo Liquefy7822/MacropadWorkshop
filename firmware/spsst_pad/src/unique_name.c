@@ -3,7 +3,7 @@
  * What clashes in a workshop is the *name*, so add the last 4 digits of that
  * address to it: "SPSST Pad 3F2A". &type_name types it so you know which is yours.
  */
-#define DT_DRV_COMPAT spsst_behavior_type_name
+#define DT_DRV_COMPAT spsst_behavior_type_text
 
 #include <stdio.h>
 #include <soc.h>
@@ -43,12 +43,31 @@ static uint32_t char_to_key(char c) {
     if (c >= '1' && c <= '9') {
         return N1 + (c - '1');
     }
-    return c == '0' ? N0 : SPACE;
+    switch (c) {
+    case '0':
+        return N0;
+    case ':':
+        return COLON;
+    case '/':
+        return FSLH;
+    case '.':
+        return DOT;
+    default:
+        return SPACE;
+    }
 }
+
+/* ZMK's own queue. It drops events when full, which loses letters or leaves a key held down. */
+extern struct k_msgq zmk_behavior_queue_msgq;
 
 static int on_pressed(struct zmk_behavior_binding *binding,
                       struct zmk_behavior_binding_event event) {
-    for (const char *c = pad_name; *c; c++) {
+    if (k_msgq_num_used_get(&zmk_behavior_queue_msgq) > 0) {
+        return ZMK_BEHAVIOR_OPAQUE; /* still typing: ignore this press */
+    }
+
+    const char *text = zmk_behavior_get_binding(binding->behavior_dev)->config;
+    for (const char *c = text; *c; c++) {
         struct zmk_behavior_binding key = {
             .behavior_dev = DEVICE_DT_NAME(DT_NODELABEL(kp)),
             .param1 = char_to_key(*c),
@@ -64,7 +83,7 @@ static int on_released(struct zmk_behavior_binding *binding,
     return ZMK_BEHAVIOR_OPAQUE;
 }
 
-static const struct behavior_driver_api type_name_api = {
+static const struct behavior_driver_api type_text_api = {
     .binding_pressed = on_pressed,
     .binding_released = on_released,
 #if IS_ENABLED(CONFIG_ZMK_BEHAVIOR_METADATA)
@@ -72,5 +91,11 @@ static const struct behavior_driver_api type_name_api = {
 #endif
 };
 
-BEHAVIOR_DT_INST_DEFINE(0, NULL, NULL, NULL, NULL, POST_KERNEL,
-                        CONFIG_KERNEL_INIT_PRIORITY_DEFAULT, &type_name_api);
+#define TYPE_TEXT_INST(n)                                                                          \
+    BUILD_ASSERT(2 * (sizeof(DT_INST_PROP_OR(n, text, pad_name)) - 1) <=                           \
+                     CONFIG_ZMK_BEHAVIORS_QUEUE_SIZE,                                              \
+                 "Text is too long: raise ZMK_BEHAVIORS_QUEUE_SIZE to 2 per character");           \
+    BEHAVIOR_DT_INST_DEFINE(n, NULL, NULL, NULL, DT_INST_PROP_OR(n, text, pad_name), POST_KERNEL,  \
+                            CONFIG_KERNEL_INIT_PRIORITY_DEFAULT, &type_text_api);
+
+DT_INST_FOREACH_STATUS_OKAY(TYPE_TEXT_INST)

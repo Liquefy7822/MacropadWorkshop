@@ -1,0 +1,7 @@
+description: Types some text. Ignored while earlier text is still being typed
+compatible: "spsst,behavior-type-text"
+include: zero_param.yaml
+properties:
+  text:
+    type: string
+    description: Letters, digits, space, colon, slash and dot only. Leave out to type this pad's Bluetooth name

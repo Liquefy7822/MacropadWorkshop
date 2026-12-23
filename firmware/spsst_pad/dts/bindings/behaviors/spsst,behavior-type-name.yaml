@@ -1,3 +1,0 @@
-description: Types this pad's unique Bluetooth name
-compatible: "spsst,behavior-type-name"
-include: zero_param.yaml

@@ -6,25 +6,13 @@
 / {
     behaviors {
         type_name: type_name {
-            compatible = "spsst,behavior-type-name";
+            compatible = "spsst,behavior-type-text";
             #binding-cells = <0>;
         };
-    };
-
-    macros {
-        // https://sopossible.sp.edu.sg/courses/schools/eee
         sp_eee: sp_eee {
-            compatible = "zmk,behavior-macro";
+            compatible = "spsst,behavior-type-text";
             #binding-cells = <0>;
-            wait-ms = <15>;
-            tap-ms = <15>;
-            bindings
-                = <&kp H &kp T &kp T &kp P &kp S &kp COLON &kp FSLH &kp FSLH>
-                , <&kp S &kp O &kp P &kp O &kp S &kp S &kp I &kp B &kp L &kp E &kp DOT>
-                , <&kp S &kp P &kp DOT &kp E &kp D &kp U &kp DOT &kp S &kp G &kp FSLH>
-                , <&kp C &kp O &kp U &kp R &kp S &kp E &kp S &kp FSLH>
-                , <&kp S &kp C &kp H &kp O &kp O &kp L &kp S &kp FSLH>
-                , <&kp E &kp E &kp E>;
+            text = "https://sopossible.sp.edu.sg/courses/schools/eee";
         };
     };
 
