@@ -14,52 +14,50 @@ By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by *
 | :-- | :-- |
 | `pcb/` | KiCad 8 project, parts list, JLCPCB files |
 | `firmware/` | `spsst_pad.uf2` to flash, plus source |
-| `lazercut-3mm/` | Acrylic case (same files as before) |
+| `lazercut-3mm/` | Acrylic case (resized for this version) |
 | `old/` | Earlier versions, including Jerry's RP2040 V5 |
 
 ## 🛠️ Parts for one pad
 
 | Part | Qty | Notes |
 | :-- | :-: | :-- |
-| Seeed XIAO **nRF52840**, no headers | 1 | Replaces the RP2040-Zero, which has no Bluetooth |
-| MX-style switch + keycap | 3 | Same as before |
+| **SuperMini nRF52840** with pin headers | 1 | Sold as "nice!nano V2 compatible". Replaces the RP2040-Zero, which has no Bluetooth |
+| USB-C data cable | 1 | Doesn't come with the SuperMini |
+| MX-style switch + keycap | 3 | |
 | PCB | 1 | `pcb/jlcpcb/GERBER-spsst-pad.zip` |
-| 3 mm acrylic: BottomPlate, TopPlate, TopSpacer | 1 each | Same as before |
-| 3 mm acrylic: BottomSpacer | **2** | Was 1 |
-| M2 × 10 mm standoff | 4 | Was M2 × 8 |
-| M2 × 6 mm screw | 8 | Same as before |
-| Slide switch, C&K OS102011MS2QN1 | 1 | Battery on/off |
-| JST-PH 2-pin header, S2B-PH-K-S | 1 | Battery plug |
-| 3.7 V LiPo **402020**, 100 mAh+, JST-PH, with protection board | 1 | Max 4.5 mm thick |
-| Kapton tape + thin foam tape | a bit | Insulates the battery |
+| 3 mm acrylic: BottomPlate, TopPlate, TopSpacer, BottomSpacer | 1 each | **New files.** V5 acrylic doesn't fit |
+| M2 × 8 mm standoff | 4 | |
+| M2 × 5 mm screw | 8 | |
+| Rubber feet, keychain | 4, 1 | |
 
-Part numbers are in [`pcb/BOM.csv`](pcb/BOM.csv).
+Bluetooth works with the pad powered by USB, so a battery is optional.
 
-**No battery?** Bluetooth still works with the pad powered by USB. Skip the last four rows, and use 1 BottomSpacer with M2 × 8 standoffs.
+**To add a battery**, each pad also needs a JST-PH 2-pin side-entry header, a 3.7 V LiPo **402020** (4 mm thick at most, 100 mAh+, with a protection board and PH2.0 plug), a **second BottomSpacer**, M2 × **10** mm standoffs instead of 8, and some Kapton and foam tape.
+
+Full list: [`pcb/BOM.csv`](pcb/BOM.csv).
 
 ## 🏭 Order the PCB
 
-Upload `pcb/jlcpcb/GERBER-spsst-pad.zip` to JLCPCB: 2 layers, 1.6 mm. Everything is hand-soldered, so no assembly service is needed.
+Upload `pcb/jlcpcb/GERBER-spsst-pad.zip` to JLCPCB: 2 layers, 1.6 mm. The board is just under 100 mm long. Everything is hand-soldered, so no assembly service is needed.
 
 ## 🔧 Build it
 
-1. **Flash first.** Follow [`firmware/README.md`](firmware/README.md) and check the XIAO shows up on Bluetooth *before* soldering it down.
-2. **Battery plug (J1)** on the **back**, opening towards the USB end. Then the **slide switch (SW4)** on the **front**. Trim the legs.
-3. **XIAO** on the **front**, lying **flat** in the corner marks, USB at the board edge. Tack one corner, straighten it, then solder all 14 edge pads.
-4. **Battery pads:** flip the board and fill the two slots under the XIAO with solder until it reaches the pads on the module. Trim or flatten anything that sticks out.
-5. **Check with a multimeter, battery unplugged:** no beep between `+` and `−` at J1, with the switch ON and then OFF.
-6. **Switches and case** as in the [V5 picture guide](old/hardware/V5/instructions.png), with the extra BottomSpacer. Ignore its microcontroller step.
-7. **Battery:** cover the joints behind the XIAO with Kapton tape, then foam-tape the battery to the BottomPlate, beside J1.
+1. **Flash first.** Follow [`firmware/README.md`](firmware/README.md) and check the SuperMini shows up on Bluetooth *before* soldering it down. Clones are sometimes dead on arrival.
+2. *(Battery only)* Solder the **battery plug (J1)** on the **back**, opening towards the keys. Trim its legs on the front.
+3. **SuperMini** on the **front**, on its pin headers, chip side up, USB at the board edge. `B-` and `B+` are the pins next to the USB port. Solder all 26 pins from the back and **trim them short**.
+4. **Switches and case:** follow the [V5 picture guide](old/hardware/V5/instructions.png). The steps are the same.
+5. *(Battery only)* With the battery unplugged, check with a multimeter that `+` and `−` at J1 don't beep. Cover the trimmed pins with Kapton tape, then foam-tape the battery to the BottomPlate at the USB end.
 
 ### 🔋 Battery safety
 
-- **Check the plug polarity on every battery.** Sellers wire JST-PH plugs both ways round, and a reversed one can destroy the XIAO. Red must meet the `+` printed on the back. Check with a multimeter, not just the wire colours.
+- **Check the plug polarity on every battery.** Sellers wire PH2.0 plugs both ways round, and a reversed one can destroy the board. Red must meet the `+` printed on the back. Check with a multimeter, not just the wire colours.
+- Pins must be trimmed and taped. A sharp pin can puncture a LiPo and start a fire.
 - Don't use a battery that is puffy, dented or gets warm.
-- It charges from USB only while the slide switch is **ON**.
+- There is no off switch. The pad sleeps after 15 minutes, and any key wakes it.
 
 ## 📶 Many pads in one room
 
-Every XIAO already has its own Bluetooth address from the factory, so addresses don't clash. What would clash is the **name**, so the firmware adds the last 4 digits of the address: `SPSST Pad 3F2A`.
+Every nRF52840 chip already has its own Bluetooth address from the factory, so addresses don't clash. What would clash is the **name**, so the firmware adds the last 4 digits of the address: `SPSST Pad 3F2A`.
 
 1. Plug your pad into your laptop by USB, open a text box, and press keys **1 + 2** together. It types its name. (If nothing appears, press **2 + 3** to switch to USB and try again.)
 2. Write the 4 digits in the **MY ID** box on the back.

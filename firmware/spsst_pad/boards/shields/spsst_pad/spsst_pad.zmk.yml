@@ -3,7 +3,7 @@ id: spsst_pad
 name: SPSST Pad
 type: shield
 url: https://github.com/Liquefy7822/MacropadWorkshop
-requires: [seeed_xiao]
+requires: [pro_micro]
 features:
   - keys
   - studio

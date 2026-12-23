@@ -1,11 +1,11 @@
 # SPSST Pad firmware (Bluetooth)
 
-[ZMK](https://zmk.dev) firmware for the Seeed XIAO nRF52840. `spsst_pad.uf2` is ready to flash; `spsst_pad/` is the source.
+[ZMK](https://zmk.dev) firmware for the SuperMini nRF52840 (nice!nano V2 compatible). `spsst_pad.uf2` is ready to flash; `spsst_pad/` is the source.
 
 ## Flash it
 
-1. Plug the pad in with a USB-C **data** cable.
-2. Double-tap the tiny reset button on the XIAO. A drive called `XIAO-BOOT` (or similar) appears.
+1. Plug the SuperMini in with a USB-C **data** cable.
+2. Touch the `RST` and `GND` pins together with tweezers **twice, quickly**. They sit next to each other, 3rd and 4th from the USB port on the `B+` side. A USB drive called `NICENANO` (or similar) appears.
 3. Drag `spsst_pad.uf2` onto it. The drive disappears by itself: done.
 
 The same file goes on every pad. Each one names itself.
@@ -27,7 +27,7 @@ To change what the keys do, plug in by USB and open [zmk.studio](https://zmk.stu
 Only needed if you edit the source. Set up the [ZMK toolchain](https://zmk.dev/docs/development/local-toolchain/setup), then from ZMK's `app` folder:
 
 ```
-west build -p -b xiao_ble//zmk -S studio-rpc-usb-uart -- -DSHIELD=spsst_pad -DZMK_EXTRA_MODULES=/full/path/to/firmware/spsst_pad
+west build -p -b nice_nano//zmk -S studio-rpc-usb-uart -- -DSHIELD=spsst_pad -DZMK_EXTRA_MODULES=/full/path/to/firmware/spsst_pad
 ```
 
 Last built with ZMK commit `603bc3c75759ae59ead26d7e772f91157833a2e8`. The result is `build/zephyr/zmk.uf2`.

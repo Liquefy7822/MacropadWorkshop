@@ -9,10 +9,11 @@
     kscan0: kscan0 {
         compatible = "zmk,kscan-gpio-direct";
         wakeup-source;
+        // pads 111, 113 and 115 on the SuperMini
         input-gpios
-            = <&xiao_d 7 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&xiao_d 8 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
-            , <&xiao_d 9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            = <&pro_micro 14 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            , <&pro_micro 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+            , <&pro_micro 18 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
             ;
     };
 
@@ -36,5 +37,5 @@
     };
 };
 
-// D8/D9 are also the XIAO's default SPI pins
-&xiao_spi { status = "disabled"; };
+// 111 and 113 are also the default SPI pins
+&pro_micro_spi { status = "disabled"; };
