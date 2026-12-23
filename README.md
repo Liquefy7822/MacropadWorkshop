@@ -33,10 +33,6 @@ By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by *
 | M2 × 5 mm screw | 8 | |
 | Rubber feet, keychain | 4, 1 | |
 
-Bluetooth works with the pad powered by USB, so a battery is optional.
-
-**To add a battery**, each pad also needs a JST-PH 2-pin side-entry header, a 3.7 V LiPo **402020** (4 mm thick at most, 100 mAh+, with a protection board and PH2.0 plug), a **second BottomSpacer**, M2 × **10** mm standoffs instead of 8, and some Kapton and foam tape.
-
 Full list: [`pcb/BOM.csv`](pcb/BOM.csv).
 
 ## 🏭 Order the PCB
@@ -50,17 +46,16 @@ Upload `pcb/jlcpcb/Macropad workshop 2027.zip` to JLCPCB: 2 layers, 1.6 mm. The 
 **Picture guide: [PDF](docs/build-guide.pdf) · [editable slides](docs/build-guide.pptx).** The short version:
 
 1. **Flash first.** Follow [`firmware/README.md`](firmware/README.md) and check the SuperMini shows up on Bluetooth *before* soldering it down. Clones are sometimes dead on arrival.
-2. *(Battery only)* Solder the **battery plug (J1)** on the **back**, opening towards the keys. Trim its legs on the front.
-3. **SuperMini** on the **front**, on its pin headers, chip side up, USB at the board edge. `B-` and `B+` are the pins next to the USB port. Solder all 26 pins from the back and **trim them short**.
-4. **Switches and case:** follow steps 2 and 3 of the picture guide.
-5. *(Battery only)* With the battery unplugged, check with a multimeter that `+` and `−` at J1 don't beep. Cover the trimmed pins with Kapton tape, then foam-tape the battery to the BottomPlate at the USB end.
+2. **SuperMini** on the **front**, on its pin headers, chip side up, USB at the board edge. Solder all 26 pins from the back and **trim them short**.
+3. **Switches and case:** follow steps 2 and 3 of the picture guide.
 
-### 🔋 Battery safety
+The two empty holes marked `+` and `−` on the back (J1) are spare. **Leave them empty, and never connect a coin cell or other battery there:** the SuperMini would try to charge it.
 
-- **Check the plug polarity on every battery.** Sellers wire PH2.0 plugs both ways round, and a reversed one can destroy the board. Red must meet the `+` printed on the back. Check with a multimeter, not just the wire colours.
-- Pins must be trimmed and taped. A sharp pin can puncture a LiPo and start a fire.
-- Don't use a battery that is puffy, dented or gets warm.
-- There is no off switch. The pad sleeps after 15 minutes, and any key wakes it.
+## 🔌 Use it without a laptop
+
+There is no battery inside. Pair the pad over Bluetooth, press **2 + 3** to switch to Bluetooth, then power it from any USB port: a phone charger or a power bank.
+
+**Some power banks switch off by themselves**, because the pad uses very little power. Pick one with a low-current mode (for earbuds and watches), and test it by leaving the pad plugged in for 10 minutes.
 
 ## 📶 Many pads in one room
 
