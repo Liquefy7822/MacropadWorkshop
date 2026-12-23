@@ -2,7 +2,7 @@
 
 A 3-key macropad you solder yourself. Works over Bluetooth or USB-C.
 
-By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by **Jerry** ([jer123se12](https://github.com/jer123se12/MacropadWorkshop)). Back artwork by Leroy.
+By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by **Jerry** ([jer123se12](https://github.com/jer123se12/MacropadWorkshop)).
 
 ![Front and back of the PCB](docs/pcb.png)
 
