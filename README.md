@@ -17,6 +17,7 @@ By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by *
 | `pcb/` | KiCad 8 project, parts list, JLCPCB files |
 | `firmware/` | `spsst_pad.uf2` to flash, plus source |
 | `lazercut-3mm/` | Acrylic case (resized for this version) |
+| `test(battery)/` | Battery version, not tested yet |
 | `docs/` | Build guide and pictures |
 | `old/` | Earlier versions, including Jerry's RP2040 V5 |
 
@@ -35,7 +36,7 @@ By **Emmanuel, KaiHang, Keene, Barry and JunHee**. Based on the V1 macropad by *
 
 Bluetooth works with the pad powered by USB, so a battery is optional.
 
-**To add a battery**, each pad also needs a JST-PH 2-pin side-entry header, a 3.7 V LiPo **402020** (4 mm thick at most, 100 mAh+, with a protection board and PH2.0 plug), a **second BottomSpacer**, M2 × **10** mm standoffs instead of 8, and some Kapton and foam tape.
+**Want a battery?** See [test(battery)](#-testbattery) below.
 
 Full list: [`pcb/BOM.csv`](pcb/BOM.csv).
 
@@ -50,17 +51,14 @@ Upload `pcb/jlcpcb/Macropad workshop 2027.zip` to JLCPCB: 2 layers, 1.6 mm. The 
 **Picture guide: [PDF](docs/build-guide.pdf) · [editable slides](docs/build-guide.pptx).** The short version:
 
 1. **Flash first.** Follow [`firmware/README.md`](firmware/README.md) and check the SuperMini shows up on Bluetooth *before* soldering it down. Clones are sometimes dead on arrival.
-2. *(Battery only)* Solder the **battery plug (J1)** on the **back**, opening towards the keys. Trim its legs on the front.
-3. **SuperMini** on the **front**, on its pin headers, chip side up, USB at the board edge. `B-` and `B+` are the pins next to the USB port. Solder all 26 pins from the back and **trim them short**.
-4. **Switches and case:** follow steps 2 and 3 of the picture guide.
-5. *(Battery only)* With the battery unplugged, check with a multimeter that `+` and `−` at J1 don't beep. Cover the trimmed pins with Kapton tape, then foam-tape the battery to the BottomPlate at the USB end.
+2. **SuperMini** on the **front**, on its pin headers, chip side up, USB at the board edge. `B-` and `B+` are the pins next to the USB port. Solder all 26 pins from the back and **trim them short**.
+3. **Switches and case:** follow steps 2 and 3 of the picture guide.
 
-### 🔋 Battery safety
+## 🔋 test(battery)
 
-- **Check the plug polarity on every battery.** Sellers wire PH2.0 plugs both ways round, and a reversed one can destroy the board. Red must meet the `+` printed on the back. Check with a multimeter, not just the wire colours.
-- Pins must be trimmed and taped. A sharp pin can puncture a LiPo and start a fire.
-- Don't use a battery that is puffy, dented or gets warm.
-- There is no off switch. The pad sleeps after 15 minutes, and any key wakes it.
+The battery version is separate while it's being tested: **[open the folder](<test(battery)/README.md>)** or [download the zip](<test(battery)/test(battery).zip>).
+
+Use the battery, spacers and steps from that folder. The picture guide and `pcb/BOM.csv` still show an older battery (402020) and position, so **don't follow them for the battery**.
 
 ## 📶 Many pads in one room
 

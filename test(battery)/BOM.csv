@@ -1,0 +1,18 @@
+Ref,Qty per pad,Part,Needed for,Notes
+U1,1,SuperMini nRF52840 (nice!nano V2 compatible) with pin headers,Everything,"13 pins per side, labelled B- and B+ next to the USB port. Not the 'XS' version"
+SW1-SW3,3,Kailh Box White switch (any MX-style switch),Everything,Same as before
+-,3,MX keycap,Everything,Same as before
+-,1,"PCB, 2 layers, 1.6 mm",Everything,Macropad workshop 2027.zip
+A1,1,"3 mm acrylic, BottomPlate",Everything,
+A2,1,"3 mm acrylic, TopPlate",Everything,
+A3,1,"3 mm acrylic, BottomSpacer",Everything,BottomSpacer.dxf. Goes against the bottom plate
+A5,1,"3 mm acrylic, BottomSpacer-open",Battery,BottomSpacer-open.dxf. Goes against the PCB
+A4,1,"3 mm acrylic, TopSpacer",Everything,
+P1,4,M2 x 10 mm standoff,Everything,"10 mm, not 8"
+P2,8,M2 x 5 mm screw,Everything,Same as before
+-,4,Rubber feet 6 x 2.5 mm,Everything,Same as before
+-,1,Keychain,Everything,Same as before
+-,1,USB-C data cable,Everything,Not included with the SuperMini
+J1,1,"JST-PH 2.0 mm 2-pin header, side entry, through-hole (S2B-PH-K-S, LCSC C173752)",Battery,Goes on the BACK of the PCB
+BT1,1,"3.7V LiPo 402030 (4 x 20 x 30 mm), 200 mAh, with protection board and PH2.0 2-pin plug",Battery,Max 4 mm thick. Must allow charging at 100 mA or more. Check plug polarity (see README)
+-,1,Kapton tape + double-sided tape 0.15 mm or thinner,Battery,"Not foam tape, it is too thick"
