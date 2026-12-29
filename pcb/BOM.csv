@@ -2,13 +2,19 @@ Ref,Qty per pad,Part,Notes
 U1,1,SuperMini nRF52840 (nice!nano V2 compatible) with pin headers,"13 pins per side, labelled B- and B+ next to the USB port. Not the 'XS' version"
 SW1-SW3,3,Kailh Box White switch (any MX-style switch),Same as before
 -,3,MX keycap,Same as before
--,1,"PCB, 2 layers, 1.6 mm",pcb/jlcpcb/Macropad workshop 2027.zip
-A1,1,"3 mm acrylic, BottomPlate",New file: 4.5 mm longer than V5
-A2,1,"3 mm acrylic, TopPlate",New file
-A3,1,"3 mm acrylic, BottomSpacer",New file. Open at the USB end to clear the SuperMini pins
-A4,1,"3 mm acrylic, TopSpacer",New file
-P1,4,M2 x 8 mm standoff,Same as before
+-,1,"PCB, 2 layers, 1.6 mm",pcb/jlcpcb/Macropad workshop 2027 v2.zip
+A1,1,"3 mm acrylic, BottomPlate",New shape. V5 and earlier 2027 cuts do not fit
+A2,1,"3 mm acrylic, TopPlate",New shape. V5 and earlier 2027 cuts do not fit
+A3,1,"3 mm acrylic, BottomSpacer",New shape. V5 and earlier 2027 cuts do not fit
+A4,1,"3 mm acrylic, TopSpacer",New shape. V5 and earlier 2027 cuts do not fit
+P1,4,M2 x 7 mm standoff,7 mm clamps the case tight. 8 mm also fits but may rattle
 P2,8,M2 x 5 mm screw,Same as before
 -,4,Rubber feet 6 x 2.5 mm,Same as before
 -,1,Keychain,Same as before
 -,1,USB-C data cable,Not included with the SuperMini
+SW4,1,Slide switch SS12D00G4 (4 mm handle),"Front, by OFF / ON"
+J1,1,"JST-PH 2.0 mm 2-pin socket, side entry, through-hole (S2B-PH-K-S, LCSC C173752)",Back. Open end faces the keys
+D1,1,3 mm red LED,Back. Long leg in the hole marked LONG. Lights up if the battery is backwards
+R1,1,"1k resistor, 1/4 W","Back, at 1K. Either way round"
+BT1,1,"LiPo 301230 (3 x 12 x 30 mm), 3.7 V 110 mAh, protection board, PH2.0 2-pin plug",Must allow charging at 100 mA or more. Red wire must meet + on the board
+-,1,"3 mm EVA foam, sticky on one side, 11 x 29 mm",Between the SuperMini and the battery
