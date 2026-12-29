@@ -16,5 +16,7 @@ SW4,1,Slide switch SS12D00G4 (4 mm handle),"Front, by OFF / ON"
 J1,1,"JST-PH 2.0 mm 2-pin socket, side entry, through-hole (S2B-PH-K-S, LCSC C173752)",Back. Open end faces the keys
 D1,1,3 mm red LED,Back. Long leg in the hole marked LONG. Lights up if the battery is backwards
 R1,1,"1k resistor, 1/4 W","Back, at 1K. Either way round"
-BT1,1,"LiPo 301230 (3 x 12 x 30 mm), 3.7 V 110 mAh, protection board, PH2.0 2-pin plug",Must allow charging at 100 mA or more. Red wire must meet + on the board
+BT1,1,"LiPo 301230 (3 x 12 x 30 mm), 3.7 V 110 mAh, protection board, PH2.0 2-pin plug, wires 50 mm or shorter","Must allow charging at 100 mA or more. Red wire must meet + on the board. Ask for IEC 62133-2 and UN 38.3 test reports"
 -,1,"3 mm EVA foam, sticky on one side, 11 x 29 mm",Between the SuperMini and the battery
+-,1,"1 mm EVA foam, sticky on one side, 11 x 29 mm",Between the battery and the bottom plate
+-,20 cm,"Polyimide (Kapton) tape, 5 mm wide",Over the SuperMini pins on top and the cut pins underneath
