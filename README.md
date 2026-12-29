@@ -56,7 +56,7 @@ Upload `pcb/jlcpcb/Macropad workshop 2027 v2.zip` to JLCPCB: 2 layers, 1.6 mm. T
 2. **Battery parts.** On the back: resistor, LED (long leg at `LONG`), battery socket (open end to the keys). On the front: slide switch.
 3. **SuperMini** on the **front**, on its pin headers, chip side up, USB at the arrow. Solder all 26 pins from the back and **trim them short**.
 4. **Key switches and case:** follow step 3 of the picture guide, then test by USB.
-5. **Beep test, before any battery.** USB out, switch **ON**, multimeter on beep: touch the two corner pins by the USB port (`B+` and `B-`). A steady beep means something is shorted, so don't fit a battery until it's fixed.
+5. **Beep test, before any battery.** USB out, switch **ON**, multimeter on beep: touch the two corner pins by the USB port (`B+` and `B-`). A steady beep means something is shorted, so don't fit a battery until it's fixed. Then slide the switch back to **OFF**.
 6. **Tape** over both rows of SuperMini pins on top, and over the cut pins and the 6 key joints underneath.
 7. **Battery last**, at a table with no irons. See below.
 8. **Close the case.** It must close without pushing.
